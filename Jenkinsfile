@@ -46,7 +46,7 @@ pipeline {
     stage('Docker Image Build') {
     steps {
         echo 'Building Docker Image...'
-        bat 'docker build -t %DOCKER_REPO%:%BUILD_NUMBER% .'
+       bat '"%DOCKER_PATH%\\docker.exe" build -t %DOCKER_REPO%:%BUILD_NUMBER% .'
     }
 }
  
