@@ -1,9 +1,6 @@
 pipeline {
     agent any
-    
-   environment {
-    DOCKER_PATH = 'C:\\Users\\hp\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
-}
+
     // Use tools Name configured in Jenkins
     tools {
         jdk 'JDK 21'
@@ -11,7 +8,8 @@ pipeline {
     }
 
     environment {
-    DOCKER_REPO = 'chaitrasrinivas2006/calculator-jenkins'
+         DOCKER_PATH = 'C:\\Users\\hp\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
+         DOCKER_REPO = 'chaitrasrinivas2006/calculator-jenkins'
 }
 
 
