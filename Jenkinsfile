@@ -90,7 +90,7 @@ stage('Docker Hub Credential Verification') {
 
                 echo Jenkins Docker authentication successful!
 
-               "%DOCKER_PATH%\docker.exe" logout
+               "%DOCKER_PATH%/docker.exe" logout
 
                 exit /b 0
             '''
