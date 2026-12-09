@@ -53,7 +53,7 @@ pipeline {
 stage('Docker Image Tag') {
     steps {
         echo 'Tagging Docker Image...'
-        bat 'docker tag %DOCKER_REPO%:%BUILD_NUMBER% %DOCKER_REPO%:latest'
+        bat '"%DOCKER_PATH%\\docker.exe" tag %DOCKER_REPO%:%BUILD_NUMBER% %DOCKER_REPO%:latest'
     }
 }
  
