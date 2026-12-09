@@ -81,7 +81,7 @@ stage('Docker Hub Credential Verification') {
 
                 echo Testing Docker Hub authentication using PowerShell...
 
-                powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$env:DOCKER_PASSWORD | docker login --username $env:DOCKER_USERNAME --password-stdin; exit $LASTEXITCODE"
+                powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$env:DOCKER_PASSWORD | & 'C:\Users\hp\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe' login --username $env:DOCKER_USERNAME --password-stdin; exit $LASTEXITCODE"
 
                 if errorlevel 1 (
                     echo Jenkins Docker authentication failed!
@@ -90,7 +90,7 @@ stage('Docker Hub Credential Verification') {
 
                 echo Jenkins Docker authentication successful!
 
-                docker logout
+               "%DOCKER_PATH%\docker.exe" logout
 
                 exit /b 0
             '''
