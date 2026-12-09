@@ -1,7 +1,7 @@
 pipeline {
     agent any
     
-    environment {
+   environment {
     DOCKER_PATH = 'C:\\Users\\hp\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin'
 }
     // Use tools Name configured in Jenkins
